@@ -1,6 +1,6 @@
 Bottleneck @ file:///croot/bottleneck_1731058641041/work
 joblib @ file:///croot/joblib_1718217211762/work
-mkl-service==2.4.0
+mkl-service==2.9.0
 mkl_fft @ file:///io/mkl313/mkl_fft_1730824109137/work
 mkl_random @ file:///io/mkl313/mkl_random_1730823916628/work
 numexpr @ file:///croot/numexpr_1730215937391/work
@@ -14,4 +14,4 @@ setuptools==75.1.0
 six @ file:///tmp/build/80754af9/six_1644875935023/work
 threadpoolctl @ file:///croot/threadpoolctl_1719407800858/work
 tzdata @ file:///croot/python-tzdata_1690578112552/work
-wheel==0.44.0
+wheel==0.48.0
