@@ -14,4 +14,4 @@ setuptools==75.1.0
 six @ file:///tmp/build/80754af9/six_1644875935023/work
 threadpoolctl @ file:///croot/threadpoolctl_1719407800858/work
 tzdata @ file:///croot/python-tzdata_1690578112552/work
-wheel==0.44.0
+wheel==0.46.2
